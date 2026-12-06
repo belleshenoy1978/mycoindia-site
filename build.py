@@ -407,6 +407,7 @@ def build_home(arts, pages):
       <p class="lede">A peer-reviewed home for research on the fungi of India and the Indian subcontinent: diversity, taxonomy, systematics, ecology and conservation. No fees to publish. No barriers to read.</p>
       <div class="cta-row"><a class="btn btn-primary" href="/about-mycoindia/author-guidelines">Submit a manuscript</a><a class="btn btn-ghost" href="/articles">Browse all articles</a></div>
     </div>
+    <div class="hero-fungus" aria-hidden="true"><img src="/assets/fungus-hero.svg?v={asset_ver("fungus-hero.svg")}" width="440" height="440" alt=""></div>
   </div>
 </section>
 
