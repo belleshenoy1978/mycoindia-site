@@ -266,6 +266,7 @@ def page(path, title, body, active=None, desc="", head_extra="", canonical=None,
   <div class="wrap foot-base">
     <span>© {year} MycoIndia – Journal of Indian Fungi. Articles are published under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span>
     <span>e-ISSN: awaited</span>
+    <span class="visitors" hidden>Visitors: <b></b></span>
     <a class="to-top" href="#main">Back to top <span aria-hidden="true">↑</span></a>
   </div>
 </footer>
