@@ -452,7 +452,7 @@ def build_home(arts, pages):
   <div>
     <p class="eyebrow">Editorial leadership</p>
     <h2>Led by working mycologists</h2>
-    <p>MycoIndia is led by Editor-in-Chief Dr. Yamini Agrawal (Department of Botany, University of Delhi) and the Managing Editor (CSIR-National Institute of Oceanography, Regional Centre, Visakhapatnam), with associate editors across fungal taxonomy, aquatic fungi, -omics and biotechnology.</p>
+    <p>MycoIndia is led by Editor-in-Chief Dr. Yamini Agrawal (Department of Botany, University of Delhi), with associate editors across fungal taxonomy, aquatic fungi, -omics and biotechnology.</p>
     <a class="btn btn-primary" href="/editorial-board">Meet the editorial board</a>
   </div>
   <div class="news-box"><p class="eyebrow">News</p>{news_html}</div>
@@ -895,7 +895,7 @@ def main():
   <div class="cta-row"><a class="btn btn-primary" href="mailto:{EMAIL}?subject=Reviewing%20for%20MycoIndia">Offer to review</a><a class="btn btn-ghost" href="/contact-us">Contact the editorial office</a></div>
 </section></div>"""
     urls.append(write("/editorial-board", page("/editorial-board", "Editorial Board", bbody, "/editorial-board",
-                                               desc="Meet the Editor-in-Chief, Managing Editor and associate editors of MycoIndia, the diamond open-access Journal of Indian Fungi.",
+                                               desc="Meet the Editor-in-Chief and associate editors of MycoIndia, the diamond open-access Journal of Indian Fungi.",
                                                head_extra=crumbs_ld([("Home", "/"), ("Editorial Board", "/editorial-board")]))))
 
     # /about-mycoindia (404 on the Google Site): show the journal information
