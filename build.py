@@ -889,7 +889,12 @@ def main():
   <p class="board-count" aria-live="polite"></p>
 </div></div>
 <div class="wrap board">{board}
-<p class="board-empty" hidden>No editor matches that search.</p></div>"""
+<p class="board-empty" hidden>No editor matches that search.</p>
+<section class="board-join" aria-labelledby="join-h">
+  <div><h2 id="join-h">Review for MycoIndia</h2>
+  <p>We welcome mycologists who would like to review manuscripts or help the journal. Write to the Editorial Office with your area of expertise and a link to your publications.</p></div>
+  <div class="cta-row"><a class="btn btn-primary" href="mailto:{EMAIL}?subject=Reviewing%20for%20MycoIndia">Offer to review</a><a class="btn btn-ghost" href="/contact-us">Contact the editorial office</a></div>
+</section></div>"""
     urls.append(write("/editorial-board", page("/editorial-board", "Editorial Board", bbody, "/editorial-board",
                                                desc="Meet the Editor-in-Chief and associate editors of MycoIndia, the diamond open-access Journal of Indian Fungi.",
                                                head_extra=crumbs_ld([("Home", "/"), ("Editorial Board", "/editorial-board")]))))
