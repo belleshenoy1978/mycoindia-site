@@ -15,6 +15,7 @@ OUT = os.path.join(ROOT, "site")
 DATA = os.path.join(ROOT, "data")
 BASE = "https://www.mycoindia.org"
 EMAIL = "contact.mycoindia@gmail.com"
+GA_ID = "G-S46VG1QCN5"  # Google Analytics 4 property "MycoIndia" (stream www.mycoindia.org)
 SUBMIT = "/about-mycoindia/author-guidelines#final-submission-checklist"
 ISSN = ""  # e-ISSN applied for; set it here when it is assigned
 sys.stdout.reconfigure(encoding="utf-8")
@@ -223,6 +224,8 @@ def page(path, title, body, active=None, desc="", head_extra="", canonical=None,
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={asset_ver("style.css")}">
 {head_extra}
+<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA_ID}');</script>
 </head>
 <body class="{body_class}">
 <a class="skip" href="#main">Skip to content</a>
