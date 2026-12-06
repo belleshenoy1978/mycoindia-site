@@ -1,0 +1,318 @@
+[
+ {
+  "id": "202401",
+  "year": 2024,
+  "number": 1,
+  "label": "MycoIndia 2024/01",
+  "type": "Editorial",
+  "title": "MycoIndia: Advancing Academic Insights into Indian Mycology",
+  "authors": [
+   "Kandikere Ramaiah Sridhar",
+   "Belle Damodara Shenoy",
+   "Rohit Sharma"
+  ],
+  "affiliations": [
+   "Department of Biosciences, Mangalore University, Mangalagangotri, Mangalore, Karnataka, India",
+   "CSIR-National Institute of Oceanography, Regional Centre, Visakhapatnam, Andhra Pradesh, India",
+   "Centre for Biodiversity Exploration and Conservation (CBEC), Bhopal, Madhya Pradesh, India"
+  ],
+  "author_affs": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ]
+  ],
+  "submitted": "2023-08-28",
+  "accepted": "2023-12-29",
+  "published": "2024-01-01",
+  "handling_editor": "Prof. Krishna Kant Sharma",
+  "reviewers": [],
+  "abstract": [],
+  "keywords": [],
+  "citation_as_published": "Sridhar KR, Shenoy BD, Sharma R (2024) MycoIndia: Advancing Academic Insights into Indian Mycology. MycoIndia 2024/01."
+ },
+ {
+  "id": "202402",
+  "year": 2024,
+  "number": 2,
+  "label": "MycoIndia 2024/02",
+  "type": "Opinion",
+  "title": "Fungal taxonomy: Are we casual about species identification?",
+  "authors": [
+   "Rohit Sharma",
+   "Belle Damodara Shenoy"
+  ],
+  "affiliations": [
+   "Centre for Biodiversity Exploration and Conservation, Tilhari, Mandla Road, Jabalpur 482021, Madhya Pradesh, India",
+   "CSIR-National Institute of Oceanography, Regional Centre, Visakhapatnam 530017, Andhra Pradesh, India"
+  ],
+  "author_affs": [
+   [
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "submitted": "2023-12-23",
+  "accepted": "2023-12-31",
+  "published": "2024-01-01",
+  "handling_editor": "Prof. Kandikere Ramaiah Sridhar",
+  "reviewers": [],
+  "abstract": [],
+  "keywords": [],
+  "citation_as_published": "Sharma R, Shenoy BD (2024) Fungal taxonomy: Are we casual about species identification? MycoIndia 2024/02."
+ },
+ {
+  "id": "202403",
+  "year": 2024,
+  "number": 3,
+  "label": "MycoIndia 2024/03",
+  "type": "Review",
+  "title": "Aquatic hyphomycetes beyond their preferred habitats and ecosystem services",
+  "authors": [
+   "Kandikere Ramaiah Sridhar"
+  ],
+  "affiliations": [
+   "Department of Biosciences, Mangalore University, Mangalagangotri, Mangalore, Karnataka, India"
+  ],
+  "author_affs": [
+   [
+    1
+   ]
+  ],
+  "submitted": "2023-07-31",
+  "accepted": "2024-02-01",
+  "published": "2024-02-01",
+  "handling_editor": "Dr. Belle Damodara Shenoy",
+  "reviewers": [
+   "Dr. Huzefa Raja",
+   "Dr. Nattawut Boonyuen",
+   "Dr. Rohit Sharma"
+  ],
+  "abstract": [
+   "Freshwater aquatic hyphomycetes play a crucial role in global nutrient cycling, mineral balancing, and productivity in flowing water systems. These fungi are keys to several ecological functions in various aquatic systems. They regulate organic waste breakdown, support nutrient recycling, and produce biologically active compounds. Remarkably, they can deliver these ecological services even in unconventional or severe environments due to their adaptive capabilities. Their resilience is further underscored by their presence in extreme habitats and their knack for colonizing distinctive materials. These fungi process exotic plant detritus, combat eutrophication, thrive in polluted habitats, protect plants by suppressing pathogens, enhance plant growth, solubilize phosphate, produce bioactive natural products, and degrade xenobiotics. For such processes, both ascomycetous and basidiomycetous fungi play a key role in litter breakdown in rivers, lakes, and other water bodies. Although aquatic hyphomycetes are a polyphyletic group belonging to Eumycota, there is a knowledge gap on the occurrence and functions of aquatic hyphomycetes outside the water column. Thus, this review addresses the occurrence, colonization, and ecosystem services of aquatic hyphomycetes under unusual or unexpected conditions, with specific examples."
+  ],
+  "keywords": [
+   "Adaptation",
+   "Colonization",
+   "Ecosystem Services",
+   "Freshwater",
+   "Ingoldian Fungi",
+   "Unusual Habitats"
+  ],
+  "citation_as_published": "Sridhar KR (2024) Aquatic hyphomycetes beyond their preferred habitats and ecosystem services. MycoIndia 2024/03."
+ },
+ {
+  "id": "202404",
+  "year": 2024,
+  "number": 4,
+  "label": "MycoIndia 2024/04",
+  "type": "Perspective",
+  "title": "Insights on marine fungal research in India",
+  "authors": [
+   "Rohit Sharma",
+   "Belle Damodara Shenoy",
+   "Kandikere Ramaiah Sridhar"
+  ],
+  "affiliations": [
+   "Centre for Biodiversity Exploration and Conservation, Tilhari, Mandla Road, Jabalpur 482021, Madhya Pradesh, India",
+   "CSIR-National Institute of Oceanography, Regional Centre, Visakhapatnam 530017, Andhra Pradesh, India",
+   "Department of Biosciences, Mangalore University, Mangalagangotri, Mangalore, Karnataka, India"
+  ],
+  "author_affs": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ]
+  ],
+  "submitted": "2024-03-26",
+  "accepted": "2024-03-30",
+  "published": "2024-03-30",
+  "handling_editor": "Dr. K. Manjusha",
+  "reviewers": [],
+  "abstract": [
+   "In this article, we present our insights on the ecological roles and biotechnological potential of marine fungi along India's diverse coastline. Our aim is to shed light on existing research gaps and underscore the pressing need for further exploration in this domain. We advocate for interdisciplinary research, heightened conservation endeavours, and enhanced public and policy awareness to harness the yet untapped potential of marine fungi for sustainable development and ecological well-being. Furthermore, we present a ten-point program aimed at catalysing future research efforts and fostering collaboration within the field of marine mycology in India. It is important to note that while our article offers valuable insights, it is not intended to serve as a comprehensive review paper."
+  ],
+  "keywords": [
+   "Biodiversity",
+   "Deep Ocean Mission",
+   "Coastal biodiversity",
+   "Marine biotechnology",
+   "Matsya 6000"
+  ],
+  "citation_as_published": "Sharma R, Shenoy BD, Sridhar KR (2024) Insights on marine fungal research in India. MycoIndia 2024/04."
+ },
+ {
+  "id": "202405",
+  "year": 2024,
+  "number": 5,
+  "label": "MycoIndia 2024/05",
+  "type": "Article",
+  "title": "An overview of <i>Poronia</i> in India and the extended distribution of <i>P. nagaraholensis</i> on elephant dung from the Western Ghats of India",
+  "authors": [
+   "Shivannegowda Mahadevakumar",
+   "Kalathil Thodi Mufeeda",
+   "Madappa Mahesh",
+   "Kandikere Ramaiah Sridhar",
+   "Pullabhotla VSRN Sarma",
+   "Chalasani Danteswari",
+   "Shambhu Kumar",
+   "Jinu Muraleedharan",
+   "Siddaiah Chandranayaka"
+  ],
+  "affiliations": [
+   "Botanical Survey of India, Andaman and Nicobar Regional Centre, Haddo 744102, Port Blair, India",
+   "Forest Pathology Department, KSCSTE-Kerala Forest Research Institute, Peechi 680653, Thrissur, Kerala, India",
+   "Department of Studies in Biotechnology, University of Mysore, Manasagangotri, Mysore 570006, Karnataka, India",
+   "Department of Biosciences, Mangalore University, Mangalagangotri, Mangalore, Karnataka, India",
+   "School of Life Sciences, University of Hyderabad, Hyderabad 500046, Telangana, India",
+   "Department of Forensic Medicine, Government Medical College Idukki, Idukki 685602, Kerala, India"
+  ],
+  "author_affs": [
+   [
+    1,
+    2
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    5
+   ],
+   [
+    2
+   ],
+   [
+    6
+   ],
+   [
+    3
+   ]
+  ],
+  "submitted": "2024-07-29",
+  "accepted": "2024-12-26",
+  "published": "2024-12-31",
+  "handling_editor": "Dr. Belle Damodara Shenoy",
+  "reviewers": [
+   "Dr. C.K. Pradeep",
+   "Dr. Rajashekara H."
+  ],
+  "abstract": [
+   "<i>Poronia</i> is an important genus of Sordariomycetes, and has been identified in the feces of many animals in addition to its specific association with elephant dung. This article presents an overview of <i>Poronia</i> species reported worldwide with a focus on India; the occurrence, molecular phylogeny and extended distribution of <i>P. nagaraholensis</i>; and a note on use of social media platforms in research investigations. Based on the literature review, only nine out of the 24 species that have been recognized worldwide were found to occur in India. A curated list of <i>Poronia</i> species is provided along with additional collections of <i>Poronia</i> from Kerala and Karnataka. This is the first comprehensive compilation of <i>Poronia</i> in India."
+  ],
+  "keywords": [
+   "Checklist",
+   "Coprophilous Fungi",
+   "Distribution",
+   "Diversity",
+   "Taxonomy"
+  ],
+  "citation_as_published": "Mahadevakumar S, Mufeeda KT, Mahesh M, Sridhar KR, Sarma PVSRN, Danteswari C, Shambhu Kumar, Jinu Muraleedharan, Chandranayaka S (2024) An overview of <i>Poronia</i> in India and the extended distribution of <i>P. nagaraholensis</i> on elephant dung from the Western Ghats of India. MycoIndia 2024/05."
+ },
+ {
+  "id": "202501",
+  "year": 2025,
+  "number": 1,
+  "label": "MycoIndia 2(1): 1–2",
+  "type": "Perspective",
+  "title": "The misuse of artificial intelligence in mycological manuscripts: An editorial perspective",
+  "authors": [
+   "Belle Damodara Shenoy"
+  ],
+  "affiliations": [
+   "CSIR-National Institute of Oceanography, Regional Centre, Visakhapatnam 530017, India",
+   "Editor-in-Chief, MycoAsia Journal of Modern Mycology"
+  ],
+  "author_affs": [
+   [
+    1,
+    2
+   ]
+  ],
+  "submitted": "2025-07-18",
+  "accepted": "2025-09-04",
+  "published": "2025-09-04",
+  "handling_editor": "Prof. Kandikere Ramaiah Sridhar",
+  "reviewers": [
+   "Dr. Arun Kumar T. K.",
+   "Dr. Mahadeva Kumar S."
+  ],
+  "abstract": [
+   "The integration of Artificial Intelligence (AI) tools, particularly Large Language Models, into the preparation of mycology manuscripts presents both opportunities and significant ethical challenges. As of 2025, their misuse has become an escalating concern, prompting new guidelines from scholarly bodies. Common issues observed in submitted manuscripts include the generation of fabricated references, the perpetuation of outdated taxonomic classifications, inconsistent grammar, and a notable lack of critical authorial synthesis. This paper argues that while AI is a valuable assistant, its use must be governed by rigorous scholarly judgment, ethical transparency, and meticulous verification of all generated content to uphold academic integrity."
+  ],
+  "keywords": [
+   "Academic Integrity",
+   "AI",
+   "Authorship",
+   "COPE",
+   "Ethics",
+   "Mycology",
+   "Plagiarism",
+   "Taxonomy"
+  ],
+  "citation_as_published": "Shenoy, B. D. (2025). The misuse of artificial intelligence in mycological manuscripts: An editorial perspective. <i>MycoIndia</i>, 2(1), 1–2."
+ },
+ {
+  "id": "202502",
+  "year": 2025,
+  "number": 2,
+  "label": "MycoIndia 2(1): 3–7",
+  "type": "Perspective",
+  "title": "Can we create a truly unified fungal taxonomy portal?",
+  "authors": [
+   "Rohit Sharma",
+   "Belle Damodara Shenoy"
+  ],
+  "affiliations": [
+   "School of Sciences, Sanjeev Agrawal Global Educational (S.A.G.E.) University, Bhopal 462022, Madhya Pradesh, India",
+   "CSIR-National Institute of Oceanography, Regional Centre, Visakhapatnam 530017, India"
+  ],
+  "author_affs": [
+   [
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "submitted": "2025-09-06",
+  "accepted": "2025-10-03",
+  "published": "2025-10-05",
+  "handling_editor": "Prof. Kandikere Ramaiah Sridhar",
+  "reviewers": [
+   "Dr. Arun Kumar T. K.",
+   "Dr. Mahadeva Kumar S."
+  ],
+  "abstract": [
+   "Fungal taxonomy remains fragmented and inadequately resourced, lacking a unified, sequence-validated, and clinically actionable framework akin to the List of Prokaryotic names with Standing in Nomenclature (LPSN). As fungal pathogens pose growing threats to global health, agriculture, and ecosystems, an integrated taxonomy platform is urgently needed, one that links nomenclature, DNA barcodes, type strains, literature, and metadata. This article proposes a Unified Fungal Taxonomy Portal (UFTP), grounded in open-access principles, international collaboration, and bioinformatic interoperability. The UFTP would improve species identification, enhance diagnostic precision, and support antifungal stewardship, meeting taxonomic, medical, and non-medical imperatives of the 21st century."
+  ],
+  "keywords": [
+   "Bioinformatics",
+   "Diagnostics",
+   "Fungus",
+   "Mycology",
+   "Taxonomy"
+  ],
+  "citation_as_published": "Sharma, R., & Shenoy, B. D. (2025). Can we create a truly unified fungal taxonomy portal? <i>MycoIndia</i>, 2(1), 3–7."
+ }
+]
