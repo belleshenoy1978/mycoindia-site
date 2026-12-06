@@ -98,7 +98,6 @@ NAV = [
     ]),
     ("Articles", "/articles"),
     ("Editorial Board", "/editorial-board"),
-    ("News", "/updates"),
     ("Contact", "/contact-us"),
 ]
 
@@ -259,7 +258,6 @@ def page(path, title, body, active=None, desc="", head_extra="", canonical=None,
     <div><h2>Connect</h2><ul>
       <li><a href="/contact-us">Contact the editorial office</a></li>
       <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
-      <li><a href="/updates">News and updates</a></li>
       <li><a href="/feed.xml">RSS feed of new articles</a></li></ul>
     </div>
   </div>
@@ -390,11 +388,6 @@ def review_times(arts):
 def build_home(arts, pages):
     latest = arts[:3]
     n_auth = len({x for a in arts for x in a["authors"]})
-    news = [n for n in re.findall(r"<h2>(.*?)</h2>\s*<p>(.*?)</p>", pages.get("updates", ""), re.S) if "Google Sites" not in n[0]][:2]
-    news_html = "".join(
-        '<article class="news-card"><p class="eyebrow">%s</p><h3>%s</h3><p>%s</p><a class="arrow-link" href="/updates">Read more <span aria-hidden="true">→</span></a></article>' % (
-            esc(re.search(r"\[updated on ([^\]]+)\]", t).group(1) if re.search(r"\[updated on ([^\]]+)\]", t) else "News"),
-            h, snippet(plain(re.sub(r"\[updated on [^\]]+\]", "", t)), 230)) for h, t in news)
     why = re.findall(r"<li><b>(.*?)</b>\s*:?\s*(.*?)</li>", pages["home"].split("Why Publish", 1)[-1], re.S)
     icons = ["diamond", "discover", "review", "rights", "continuous", "summary", "discover", "review"]
     why_html = "".join('<div class="why"><span class="why-num" aria-hidden="true">%02d</span>%s<h3>%s</h3><p>%s</p></div>' % (
@@ -449,14 +442,13 @@ def build_home(arts, pages):
   </ul>
 </div></section>
 
-<section class="section section-tint section-lead"><div class="wrap lead-grid">
+<section class="section section-tint section-lead"><div class="wrap">
   <div>
     <p class="eyebrow">Editorial leadership</p>
     <h2>Led by working mycologists</h2>
     <p>MycoIndia is led by Editor-in-Chief Dr. Yamini Agrawal (Department of Botany, University of Delhi), with associate editors across fungal taxonomy, aquatic fungi, -omics and biotechnology.</p>
     <a class="btn btn-primary" href="/editorial-board">Meet the editorial board</a>
   </div>
-  <div class="news-box"><p class="eyebrow">News</p>{news_html}</div>
 </div></section>
 """
     org = {"@type": "Organization", "@id": BASE + "/#org", "name": "MycoIndia", "url": BASE + "/",
@@ -839,7 +831,6 @@ def main():
         "about-mycoindia/guidelines-for-reviewers": "What we ask of the experts who review for MycoIndia.",
         "about-mycoindia/guidelines-for-editors": "Responsibilities of MycoIndia's editors.",
         "contact-us": "We welcome enquiries from authors, reviewers, readers and the wider mycology community.",
-        "updates": "News from the MycoIndia editorial office.",
     }
     titles = {
         "about-mycoindia/journal-information": "Journal Information",
@@ -849,7 +840,6 @@ def main():
         "about-mycoindia/guidelines-for-reviewers": "Guidelines for Reviewers",
         "about-mycoindia/guidelines-for-editors": "Guidelines for Editors",
         "contact-us": "Contact Us",
-        "updates": "News and Updates",
     }
     seo_desc = {
         "about-mycoindia/journal-information": "About MycoIndia, the diamond open-access Journal of Indian Fungi: vision, scope, continuous publication, open access, licensing and policies.",
@@ -859,7 +849,6 @@ def main():
         "about-mycoindia/guidelines-for-reviewers": "Guidance for peer reviewers at MycoIndia: what to assess in a mycology manuscript, confidentiality and conflicts of interest.",
         "about-mycoindia/guidelines-for-editors": "Responsibilities of MycoIndia editors: assessing manuscripts, selecting reviewers, reaching decisions and upholding publication ethics.",
         "contact-us": "Contact the MycoIndia editorial office: email and postal address for authors, reviewers and readers of the Journal of Indian Fungi.",
-        "updates": "News and updates from MycoIndia – Journal of Indian Fungi.",
     }
     for slug, title in titles.items():
         frag = pages[slug.replace("/", "--")]
@@ -867,11 +856,12 @@ def main():
             frag = frag.replace("{{REVIEW_TIMES}}", review_times(arts))
         if slug == "contact-us":
             frag = re.sub(r"^\s*<h2>Contact Us</h2>\s*<p>.*?</p>", "", frag, flags=re.S)
-        if slug == "updates":
-            frag = re.sub(r"\s*\[updated on ([^\]]+)\]", lambda m: '</p><p class="small">Posted ' + m.group(1) + "", frag)
         trail = [("Home", "/")] + ([("About", "/about-mycoindia/journal-information")] if slug.startswith("about-mycoindia") and slug != "about-mycoindia/journal-information" else []) + [(title, "/" + slug)]
         urls.append(write("/" + slug, page("/" + slug, title, prose_page("/" + slug, title, frag, "/" + slug, lede.get(slug, "")), "/" + slug,
                                            desc=seo_desc.get(slug, lede.get(slug, "")), head_extra=crumbs_ld(trail))))
+
+    write("/updates", '<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>MycoIndia</title>'
+                      '<link rel="canonical" href="%s/"><meta http-equiv="refresh" content="0; url=/">' % BASE)
 
     board, bstats = build_board(pages["editorial-board"])
     area_chips = "".join('<a class="chip" href="#%s">%s <span>%d</span></a>' % (i, esc(t), n) for i, t, n in bstats["areas"])
