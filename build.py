@@ -103,9 +103,9 @@ NAV = [
 
 # The standard open-access symbol (open padlock, PLoS design, CC0), in its usual orange
 OA_LOGO = ('<svg class="oa" viewBox="0 0 24 36" role="img" aria-label="Open access"><title>Open access</title>'
-           '<path d="M7 21V10a5 5 0 0 1 10 0v3" fill="none" stroke="#F68212" stroke-width="3.6" stroke-linecap="round"/>'
-           '<circle cx="12" cy="25.5" r="7.5" fill="none" stroke="#F68212" stroke-width="3.6"/>'
-           '<circle cx="12" cy="25.5" r="2.6" fill="#F68212"/></svg>')
+           '<path d="M7 21V10a5 5 0 0 1 10 0v3" fill="none" stroke="#5e9a7c" stroke-width="3.6" stroke-linecap="round"/>'
+           '<circle cx="12" cy="25.5" r="7.5" fill="none" stroke="#5e9a7c" stroke-width="3.6"/>'
+           '<circle cx="12" cy="25.5" r="2.6" fill="#5e9a7c"/></svg>')
 
 LOGO_SVG = '<img class="mark" src="/assets/logo-192.png" alt="" width="54" height="54">'
 
@@ -215,7 +215,7 @@ def page(path, title, body, active=None, desc="", head_extra="", canonical=None,
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="MycoIndia – Journal of Indian Fungi">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#3d2416">
+<meta name="theme-color" content="#1e3a2f">
 <link rel="icon" href="/assets/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="MycoIndia: latest articles" href="/feed.xml">
@@ -407,7 +407,6 @@ def build_home(arts, pages):
       <p class="lede">A peer-reviewed home for research on the fungi of India and the Indian subcontinent: diversity, taxonomy, systematics, ecology and conservation. No fees to publish. No barriers to read.</p>
       <div class="cta-row"><a class="btn btn-primary" href="/about-mycoindia/author-guidelines">Submit a manuscript</a><a class="btn btn-ghost" href="/articles">Browse all articles</a></div>
     </div>
-    <div class="hero-logo"><img src="/assets/logo-512.png" width="420" height="420" alt="MycoIndia, Journal of Indian Fungi, established 2023"></div>
   </div>
 </section>
 
