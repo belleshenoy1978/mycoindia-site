@@ -264,7 +264,7 @@ def page(path, title, body, active=None, desc="", head_extra="", canonical=None,
   <div class="wrap foot-base">
     <span>© {year} MycoIndia – Journal of Indian Fungi. Articles are published under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span>
     <span>e-ISSN: awaited</span>
-    <span class="visitors" hidden>Visitors: <b></b></span>
+    <a class="visitors" href="/visitors" title="See where visitors come from" hidden>Visitors: <b></b> · map →</a>
     <a class="to-top" href="#main">Back to top <span aria-hidden="true">↑</span></a>
   </div>
 </footer>
@@ -791,6 +791,74 @@ def write(path, content):
     return path
 
 
+def map_centres(world):
+    """Centre of each country's largest outline, in map coordinates (for the visitor dots)."""
+    out = {}
+    for iso, _name, d in world["countries"]:
+        best = None
+        for ring in re.findall(r"M([^Z]+)Z", d):
+            pts = [tuple(map(float, xy.split())) for xy in ring.split("L")]
+            a = cx = cy = 0.0
+            for (x1, y1), (x2, y2) in zip(pts, pts[1:] + pts[:1]):
+                cross = x1 * y2 - x2 * y1
+                a += cross
+                cx += (x1 + x2) * cross
+                cy += (y1 + y2) * cross
+            if a and (best is None or abs(a) > abs(best[0])):
+                best = (a, cx / (3 * a), cy / (3 * a))
+        if best:
+            out[iso] = [round(best[1], 1), round(best[2], 1)]
+    return out
+
+
+def visitors_page():
+    """/visitors: a borderless world map with a dot per country visitors came from. The counts come from
+    www.mycoasia.in/api/visitor-map in the browser (assets/visitors.js); this page carries only the map."""
+    world = json.load(open(os.path.join(ROOT, "data", "world_map.json"), encoding="utf-8"))
+    meta = {"centres": map_centres(world), "names": {iso: name for iso, name, _d in world["countries"]}}
+    # Places too small for the 1:110m map get a dot at their longitude/latitude (same equirectangular projection)
+    small = {"SG": ("Singapore", 103.8, 1.35), "HK": ("Hong Kong", 114.17, 22.3), "MO": ("Macao", 113.54, 22.2),
+             "TW": ("Taiwan", 120.96, 23.7), "BH": ("Bahrain", 50.56, 26.07), "MV": ("Maldives", 73.22, 3.2),
+             "QA": ("Qatar", 51.2, 25.3), "MT": ("Malta", 14.4, 35.9), "MU": ("Mauritius", 57.55, -20.3),
+             "BN": ("Brunei", 114.7, 4.5), "XK": ("Kosovo", 20.9, 42.6), "PR": ("Puerto Rico", -66.5, 18.2),
+             "LU": ("Luxembourg", 6.13, 49.8)}
+    for iso, (name, lon, lat) in small.items():
+        meta["names"].setdefault(iso, name)
+        meta["centres"].setdefault(iso, [round((lon + 180) * 1000 / 360, 1), round(233.2 - lat * 1000 / 360, 1)])
+    land = "".join('<path d="%s"/>' % d for _iso, _name, d in world["countries"])
+    body = f"""
+<div class="page-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Visitors</span></nav>
+  <h1>Visitors around the world</h1>
+  <p class="lede">Where readers of MycoIndia come from. Each visitor is counted once a day.</p>
+</div></div>
+<div class="wrap visit-wrap">
+  <p class="visit-periods" role="group" aria-label="Period">
+    <button type="button" data-period="all" aria-pressed="true">All time</button>
+    <button type="button" data-period="365" aria-pressed="false">Last 12 months</button>
+    <button type="button" data-period="30" aria-pressed="false">Last 30 days</button>
+  </p>
+  <p class="visit-summary" aria-live="polite">Loading visitor numbers…</p>
+  <figure class="world-map">
+    <svg viewBox="0 0 {int(world['width'])} {int(world['height'])}" role="img" aria-labelledby="map-title">
+      <title id="map-title">World map with a dot for each country visitors came from</title>
+      <g class="land" fill="#ccd9cf" stroke="#ccd9cf">{land}</g><g class="dots" fill="#b89a5e" stroke="#fff"></g>
+    </svg>
+    <figcaption class="map-legend">Each dot is a country visitors came from; bigger dots, more visitors.</figcaption>
+  </figure>
+  <div class="table-scroll"><table class="visit-table" hidden>
+    <thead><tr><th>Country</th><th>Visitors</th><th>Share</th></tr></thead><tbody></tbody>
+  </table></div>
+  <p class="visit-note">Visitors are counted by the MycoAsia submission system at www.mycoasia.in, which also counts MycoIndia separately. Countries are looked up there from each visitor's network address, which is never stored; only daily counts per country are kept. No cookies are used.</p>
+</div>
+<script type="application/json" id="map-meta">{json.dumps(meta, separators=(",", ":"))}</script>
+<script src="/assets/visitors.js?v={asset_ver('visitors.js')}" defer></script>
+"""
+    return page("/visitors", "Visitors around the world", body,
+                desc="Where MycoIndia's readers come from: a world map of daily visitor counts by country.")
+
+
+
 def main():
     arts, pages = load()
     os.makedirs(OUT, exist_ok=True)
@@ -805,6 +873,7 @@ def main():
 
     body, head = build_home(arts, pages)
     urls.append(write("/", page("/", "MycoIndia", body, "/", head_extra=head, body_class="home")))
+    urls.append(write("/visitors", visitors_page()))
     # Google Sites also served the home page at /home: keep it, canonical to /
     write("/home", page("/home", "MycoIndia", body, "/", head_extra=head, canonical=BASE + "/", body_class="home"))
 
