@@ -834,7 +834,7 @@ html{scrollbar-color:color-mix(in srgb,var(--sky) 45%,transparent) transparent}
    Wider page grid; text columns fill the space beside the "On this page" / article sidebars. */
 :root{--wrap:1280px}
 .prose-grid.has-toc{grid-template-columns:minmax(0,1fr) 270px;gap:44px}
-.article-grid{grid-template-columns:minmax(0,1fr) 300px;gap:44px}
+@media (min-width:1001px){.article-grid{grid-template-columns:minmax(0,1fr) 300px;gap:44px}}
 .prose,.art-body{max-width:none}
 .prose-grid:not(.has-toc) .prose{max-width:1000px}
 .art-title,.art-affs ol{max-width:1040px}
@@ -844,3 +844,23 @@ html{scrollbar-color:color-mix(in srgb,var(--sky) 45%,transparent) transparent}
 .search-big{max-width:820px}
 .board-tools,.visit-note{max-width:none}
 .why-intro{max-width:560px}
+
+/* ---------- wide pages (8 Dec 2026, user: "make mycoindia.org pages wide too"); same as www.mycoasia.org ---------- */
+:root{--wrap:1440px}
+.wrap{padding-left:32px;padding-right:32px}
+@media (min-width:1001px){
+  .prose-grid.has-toc{grid-template-columns:minmax(0,1fr) 280px;justify-content:stretch;column-gap:48px}
+  .prose{max-width:none}
+}
+@media (min-width:1001px) and (max-width:1180px){.prose-grid.has-toc{grid-template-columns:minmax(0,1fr) 240px}}
+@media (min-width:1101px){.article-grid{grid-template-columns:minmax(0,1fr) 320px;gap:48px}}
+.art-body{max-width:none}
+.prose-grid:not(.has-toc) .prose{max-width:1100px}
+.art-title,.art-affs ol{max-width:1100px}
+.lede{max-width:84ch}
+.lead-grid p{max-width:none}
+.hero-solo .hero-copy{max-width:1000px}
+.search-big{max-width:860px}
+.board-tools,.visit-note{max-width:none}
+.why-intro{max-width:600px}
+@media (max-width:640px){.wrap{padding-left:16px;padding-right:16px}}
