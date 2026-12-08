@@ -120,7 +120,9 @@ def main():
     arts = json.load(open(path, encoding="utf-8"))
     for a in arts:
         for field in ("title", "abstract", "plain_summary", "keywords"):
-            v = a.get(field)
+            if field not in a:
+                continue
+            v = a[field]
             vals = v if isinstance(v, list) else [v]
             new = []
             for x in vals:
