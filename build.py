@@ -439,6 +439,12 @@ def build_home(arts, pages):
   <div class="card-grid">{''.join(mini_card(a) for a in latest)}</div>
 </div></section>
 
+<section class="section" style="padding-top:0"><div class="wrap">
+  <div class="cite-box"><p class="eyebrow" style="margin:0 0 6px">Recommended reading</p>
+  <p style="margin:0 0 6px"><a href="https://www.mycoasia.org/202605.html" target="_blank" rel="noopener"><b>Is the Linnaean tradition slowing down fungal taxonomy?</b></a></p>
+  <p style="margin:0;font-size:15px">Belle Damodara Shenoy · <i>MycoAsia</i> 2026/05 · 12 December 2026 · open access</p></div>
+</div></section>
+
 <section class="section section-tint"><div class="wrap">
   <div class="section-head why-head"><div><p class="eyebrow">For authors</p><h2>Why publish with MycoIndia</h2></div><p class="why-intro">A dedicated, rigorous platform for Indian mycology: no fees, no paywalls, and careful peer review.</p></div>
   <div class="why-grid">{why_html}</div>
