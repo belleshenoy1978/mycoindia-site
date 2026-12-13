@@ -276,7 +276,7 @@ def page(path, title, body, active=None, desc="", head_extra="", canonical=None,
     </div>
   </div>
   <div class="wrap foot-base">
-    <span>© {year} MycoIndia – Journal of Indian Fungi. Articles are published under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span>
+    <span>© {year} MycoIndia – Journal of Indian Fungi. Managing Editor: <a href="https://www.belleshenoy.in" target="_blank" rel="noopener">Belle Damodara Shenoy</a>. Sister journal: <a href="https://www.mycoasia.org" target="_blank" rel="noopener">MycoAsia</a>. Articles are published under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span>
     <span>e-ISSN: awaited</span>
     <span>Last updated: {LAST_UPDATED}</span>
     <a class="visitors" href="/visitors" title="See where visitors come from" hidden>Visitors: <b></b> · map →</a>
